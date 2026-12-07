@@ -144,7 +144,7 @@ Customer_Purchase_Prediction/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone  https://github.com/chandanidevare/Customer-Purchase-Prediction.git
 ```
 
 **2. Navigate to the project folder**
