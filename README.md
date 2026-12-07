@@ -180,6 +180,16 @@ Through this project, I gained practical experience in:
 - Building interactive applications using Streamlit
 
 
+## 📊 Model Performance Visualizations
+
+### 1. Machine Learning Model Accuracy Comparison
+
+![Model Accuracy Comparison](visuals/model_comparison.png)
+
+### 2. Accuracy vs F1-Score Comparison
+
+![Accuracy vs F1-Score](visuals/model_accuracy_f1_comparison.png)
+
 
 ## 👩‍💻 Author
 
