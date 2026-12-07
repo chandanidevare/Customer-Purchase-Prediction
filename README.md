@@ -179,6 +179,8 @@ Through this project, I gained practical experience in:
 - Model serialization using Joblib
 - Building interactive applications using Streamlit
 
+
+
 ## 👩‍💻 Author
 
 **Chandani Devare**
@@ -188,6 +190,11 @@ BCA Graduate | Aspiring Data Analyst / Machine Learning Enthusiast
 - GitHub: https://github.com/chandanidevare
 - LinkedIn: https://linkedin.com/in/chandani-devare-6a4854312
 
+## 🚀 Live Demo
+
+Try the Customer Purchase Prediction application:
+
+[Open Streamlit App](https://customer-purchase-prediction-azanvm2us5r6ccfy5rhqqj.streamlit.app/)
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
